@@ -1,0 +1,64 @@
+/* AVF */
+
+:root{
+
+--avf-primary:#70503b;
+--avf-secondary:#f3f1ed;
+--avf-accent:#b59b7b;
+
+}
+
+
+/* ヘッダー */
+
+.site-header{
+
+background:
+var(--avf-primary);
+
+color:white;
+
+}
+
+
+.site-header a{
+
+color:white;
+
+}
+
+
+.site-header a:hover{
+
+color:#ffe0a5;
+
+}
+
+
+/* 本文 */
+
+body{
+font-family:
+"Yu Gothic",
+"游ゴシック",
+"Meiryo",
+sans-serif;
+
+background:
+var(--avf-secondary);
+
+color:#3b3028;
+
+}
+
+
+/* 見出し */
+
+h1,
+h2,
+h3{
+
+color:
+var(--avf-primary);
+
+}

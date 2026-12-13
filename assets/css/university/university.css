@@ -1,0 +1,42 @@
+/* =========================
+   UNIVERSITY BASE THEME
+========================= */
+
+body.site-university {
+  background: #f9f9fb;
+  color: #1a1a1a;
+  font-family: system-ui, sans-serif;
+}
+
+/* ヘッダー全体の大学共通トーン */
+.site-university .site-header {
+  border-bottom: 1px solid #ddd;
+  background: #fff;
+}
+
+/* ロゴ（大学共通） */
+.site-university .logo {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* ナビ（大学共通） */
+.site-university nav a {
+  color: #333;
+}
+
+.site-university nav a:hover {
+  color: #0066cc;
+}
+
+/* 記事の基礎トーン */
+.site-university article {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+}
+
+/* サイドバー */
+.site-university aside {
+  background: #fafafa;
+  border-left: 1px solid #eee;
+}

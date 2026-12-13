@@ -1,0 +1,94 @@
+/* 蟹葉大学 */
+
+
+:root {
+
+  --uni-primary:#123b63;
+  --uni-secondary:#ffffff;
+  --uni-accent:#00bcd4;
+
+}
+
+
+
+body {
+
+  background:
+    #fff;
+
+  font-family:
+    "Noto Sans JP",
+    sans-serif;
+
+}
+
+
+
+.site-header {
+
+  background:
+    linear-gradient(
+      90deg,
+      #123b63,
+      #155b7a
+    );
+
+}
+
+
+
+h1,
+h2,
+h3 {
+
+  color:
+    var(--uni-primary);
+
+}
+
+
+
+h2 {
+
+  border-bottom:
+
+    2px solid
+    var(--uni-accent);
+
+}
+
+
+
+main a {
+
+  color:
+    #007c91;
+
+}
+
+
+
+.card {
+
+  border:
+
+    1px solid
+    #d9e8ef;
+
+  background:white;
+
+  box-shadow:
+
+    0 3px 10px
+    rgba(0,0,0,.05);
+
+}
+
+
+
+.badge {
+
+  background:
+    var(--uni-accent);
+
+}

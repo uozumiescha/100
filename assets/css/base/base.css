@@ -1,0 +1,141 @@
+/* =========================
+   BASE RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   ROOT
+========================= */
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  background: #fff;
+  color: #111;
+}
+
+/* =========================
+   BASIC ELEMENTS
+========================= */
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ul {
+  list-style: none;
+}
+
+.breadcrumbs{
+
+margin:1rem 0;
+
+font-size:.9rem;
+
+}
+
+.breadcrumbs ul{
+
+display:flex;
+
+gap:.5rem;
+
+list-style:none;
+
+padding:0;
+
+margin:0;
+
+flex-wrap:wrap;
+
+}
+
+.breadcrumbs li::after{
+
+content:"›";
+
+margin-left:.5rem;
+
+color:#888;
+
+}
+
+.breadcrumbs li:last-child::after{
+
+content:"";
+
+}
+
+.breadcrumbs a{
+
+text-decoration:none;
+
+}
+
+.breadcrumbs span{
+
+font-weight:bold;
+
+}
+
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  font-size: .85rem;
+  margin: 1rem 0;
+  opacity: .9;
+}
+
+.breadcrumbs a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumbs .sep {
+  opacity: .5;
+}
+
+.nav-tree details {
+  margin: 4px 0;
+}
+
+.nav-tree summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.nav-leaf {
+  margin-left: 12px;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.nav-tree {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0;
+  margin: 0;
+}
+
+.nav-tree li {
+  display: block;
+}

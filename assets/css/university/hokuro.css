@@ -1,0 +1,108 @@
+/* 帆玄大学 */
+
+
+:root {
+
+  --uni-primary:#702c2c;
+  --uni-secondary:#f1e2c4;
+  --uni-accent:#8b7a32;
+
+}
+
+
+
+body {
+
+  background:
+    var(--uni-secondary);
+
+  font-family:
+
+    "M PLUS Rounded 1c",
+    sans-serif;
+
+}
+
+
+
+.site-header {
+
+  background:
+
+    linear-gradient(
+      90deg,
+      #702c2c,
+      #8b7a32
+    );
+
+}
+
+
+
+h1,
+h2,
+h3 {
+
+  color:
+    var(--uni-primary);
+
+}
+
+
+
+h2 {
+
+  border-left:
+
+    8px solid
+    var(--uni-accent);
+
+  padding-left:
+    1rem;
+
+}
+
+
+
+main a {
+
+  color:
+
+    #5b6d28;
+
+}
+
+
+
+.card {
+
+  background:
+
+    rgba(255,255,255,.55);
+
+  border-radius:
+
+    12px;
+
+  border:
+
+    1px solid
+    rgba(112,44,44,.2);
+
+}
+
+
+
+/* 民俗資料感 */
+
+.note {
+
+  background:
+
+    #ead7ae;
+
+  border-radius:
+
+    8px;
+
+}

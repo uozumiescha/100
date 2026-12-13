@@ -1,0 +1,93 @@
+/* 盤府大学 */
+
+
+:root {
+
+  --uni-primary:#102a43;
+  --uni-secondary:#f7f7f5;
+  --uni-accent:#d9822b;
+
+}
+
+
+
+body {
+
+  background:
+    var(--uni-secondary);
+
+  font-family:
+    "Noto Sans JP",
+    sans-serif;
+
+}
+
+
+
+.site-header {
+
+  background:
+    var(--uni-primary);
+
+}
+
+
+
+h1,
+h2,
+h3 {
+
+  color:
+    var(--uni-primary);
+
+}
+
+
+
+h2 {
+
+  border-bottom:
+
+    3px double
+    var(--uni-accent);
+
+}
+
+
+
+main a {
+
+  color:
+    #9c5315;
+
+}
+
+
+
+.card {
+
+  border-radius:
+    0;
+
+  border:
+
+    1px solid
+    #ccd5df;
+
+  background:white;
+
+}
+
+
+
+blockquote {
+
+  border-left:
+
+    5px solid
+    var(--uni-accent);
+
+  background:
+    #fff7ed;
+
+}

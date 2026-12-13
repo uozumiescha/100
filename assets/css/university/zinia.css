@@ -1,0 +1,120 @@
+/* 治尼阿大学 */
+
+
+:root {
+
+  --uni-primary:#4b206b;
+  --uni-secondary:#faf4e8;
+  --uni-accent:#b74735;
+
+}
+
+
+
+body {
+
+  background:
+    var(--uni-secondary);
+
+  font-family:
+
+    "Yu Mincho",
+    "Hiragino Mincho ProN",
+    serif;
+
+}
+
+
+
+.site-header {
+
+  background:
+
+    linear-gradient(
+      120deg,
+      #4b206b,
+      #6c3b8f
+    );
+
+}
+
+
+
+h1,
+h2,
+h3 {
+
+  color:
+    var(--uni-primary);
+
+  letter-spacing:
+    .08em;
+
+}
+
+
+
+h2 {
+
+  padding-bottom:
+    .5rem;
+
+  border-bottom:
+
+    1px solid
+    var(--uni-accent);
+
+}
+
+
+
+main a {
+
+  color:
+    var(--uni-accent);
+
+}
+
+
+
+.card {
+
+  background:white;
+
+  padding:
+    2.5rem;
+
+  box-shadow:
+
+    0 10px 30px
+    rgba(75,32,107,.08);
+
+}
+
+
+
+.fade {
+
+  animation:
+
+    fadeIn 1s ease;
+
+}
+
+
+
+@keyframes fadeIn {
+
+from {
+
+ opacity:0;
+
+}
+
+to {
+
+ opacity:1;
+
+}
+
+}

@@ -1,0 +1,51 @@
+:root{
+
+--inst-primary:#2f5b7c;
+--inst-secondary:#fbfcfb;
+--inst-accent:#3f7b5d;
+
+}
+
+body{
+
+background:#fbfcfb;
+font-family:"Noto Serif JP",serif;
+line-height:2.2;
+
+}
+
+.wrapper{
+
+max-width:1400px;
+
+}
+
+main{
+
+max-width:900px;
+margin:auto;
+
+}
+
+.site-header{
+
+background:linear-gradient(180deg,#2f5b7c,#7aa6b8);
+
+}
+
+h2{
+
+border-left:6px solid var(--inst-accent);
+padding-left:1rem;
+margin:4rem 0 2rem;
+
+}
+
+.card{
+
+padding:2.5rem;
+background:white;
+border:none;
+box-shadow:0 15px 40px rgba(0,0,0,.05);
+
+}

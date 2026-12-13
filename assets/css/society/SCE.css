@@ -1,0 +1,125 @@
+/* ==================================
+   SCE - 食人種生態学会 Theme
+   ================================== */
+
+
+:root {
+
+  --sce-primary:
+    #5b4636;
+
+  --sce-secondary:
+    #f2ead8;
+
+  --sce-accent:
+    #b08a3c;
+
+}
+
+
+/* page */
+
+body {
+
+  background:
+    var(--sce-secondary);
+
+  color:
+    #3a3028;
+
+}
+
+
+/* headings */
+
+h1,
+h2,
+h3 {
+
+  font-family:
+    "Noto Serif JP",
+    serif;
+
+  color:
+    var(--sce-primary);
+
+}
+
+
+/* links */
+
+a {
+
+  color:
+    var(--sce-accent);
+
+}
+
+
+/* panels */
+
+.card,
+.box,
+.note {
+
+  background:
+    #fffaf0;
+
+  border:
+
+    1px solid
+    #d8c8a8;
+
+}
+
+
+/* buttons */
+
+button,
+.button {
+
+  background:
+    var(--sce-primary);
+
+  color:
+    white;
+
+  border-radius:
+    2px;
+
+}
+
+
+/* tables */
+
+table {
+
+  border-collapse:
+    collapse;
+
+}
+
+
+th {
+
+  background:
+    #e8dcc0;
+
+  color:
+    var(--sce-primary);
+
+}
+
+
+/* special */
+
+blockquote {
+
+  border-left:
+    4px solid
+    var(--sce-accent);
+
+  background:
+    rgba(176,138,60,.08);
+
+}

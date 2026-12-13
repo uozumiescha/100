@@ -1,0 +1,132 @@
+/* 習松大学 */
+
+:root {
+
+  --uni-primary: #285943;
+  --uni-secondary: #f4eedc;
+  --uni-accent: #88b95a;
+
+}
+
+
+body {
+
+  background-color:
+    var(--uni-secondary);
+
+  font-family:
+    "Noto Serif JP",
+    serif;
+
+}
+
+
+
+/* Header */
+
+.site-header {
+
+  background:
+    linear-gradient(
+      180deg,
+      #285943,
+      #3b6f4e
+    );
+
+  color:white;
+
+}
+
+
+
+.logo {
+
+  font-family:
+    "Noto Serif JP",
+    serif;
+
+  letter-spacing:
+    .15em;
+
+}
+
+
+
+/* Titles */
+
+h1,
+h2,
+h3 {
+
+  color:
+    var(--uni-primary);
+
+  font-weight:
+    500;
+
+}
+
+
+
+h2 {
+
+  border-left:
+    5px solid var(--uni-accent);
+
+  padding-left:
+    1rem;
+
+}
+
+
+
+/* Links */
+
+main a {
+
+  color:
+    #356b45;
+
+  text-decoration:
+    underline;
+
+}
+
+
+
+main a:hover {
+
+  color:
+    var(--uni-accent);
+
+}
+
+
+
+/* Cards */
+
+.card {
+
+  background:
+    rgba(255,255,255,.7);
+
+  border:
+
+    1px solid
+    rgba(40,89,67,.2);
+
+  padding:
+    2rem;
+
+}
+
+
+
+/* 空間を広く */
+
+main {
+
+  line-height:
+    2.1;
+
+}
