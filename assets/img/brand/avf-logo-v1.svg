@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="96" viewBox="0 0 480 96">
+  <path d="M16 25h26l6 6 6-6h26v48H54l-6 5-6-5H16Z" fill="none" stroke="#70503b" stroke-width="3"/><path d="M48 32v40M24 39h15M24 48h15M57 39h15M57 48h15" fill="none" stroke="#b59b7b" stroke-width="3"/><path d="M24 58h10M57 58h10" stroke="#70503b" stroke-width="3"/>
+  <g font-family="'Yu Gothic', Meiryo, sans-serif" fill="#70503b">
+    <text x="110" y="46" font-size="23" letter-spacing="0">アンスロポリス牙人研究所</text>
+    <text x="112" y="70" font-family="'Yu Gothic', sans-serif" font-size="11" letter-spacing="2">AVF</text>
+  </g>
+  <path d="M110 83h354" stroke="#b59b7b" stroke-width="1"/>
+</svg>

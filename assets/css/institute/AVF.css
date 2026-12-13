@@ -13,8 +13,7 @@
 
 .site-header{
 
-background:
-var(--avf-primary);
+background:linear-gradient(90deg,rgba(112,80,59,.84),rgba(112,80,59,.42)),url("../../img/headers/avf-records-v1.png") center/cover;
 
 color:white;
 

@@ -29,7 +29,7 @@ margin:auto;
 
 .site-header{
 
-background:linear-gradient(180deg,#2f5b7c,#7aa6b8);
+background:linear-gradient(180deg,rgba(47,91,124,.78),rgba(47,91,124,.42)),url("../../img/headers/nel-forest-v1.png") center/cover;
 
 }
 

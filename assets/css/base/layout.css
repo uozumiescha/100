@@ -45,6 +45,17 @@
   font-size: 18px;
 }
 
+.logo img {
+  display: block;
+  max-width: min(240px, 42vw);
+  height: auto;
+}
+
+.logo:has(img) {
+  background: rgba(255,255,255,.94);
+  padding: 4px;
+}
+
 /* ナビ */
 nav ul {
   display: flex;

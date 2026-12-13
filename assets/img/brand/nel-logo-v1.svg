@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="96" viewBox="0 0 480 96">
+  <path d="M15 72V24h14l30 35V24h15v48H60L30 37v35Z" fill="#2f5b7c"/><path d="M42 48c0-18 13-29 32-31-1 18-13 30-32 31Z" fill="#3f7b5d"/><path d="m45 45 23-22" stroke="#fff" stroke-width="2"/>
+  <g font-family="'Yu Gothic', Meiryo, sans-serif" fill="#2f5b7c">
+    <text x="110" y="46" font-size="29" letter-spacing="3">北方生態研究所</text>
+    <text x="112" y="70" font-family="'Yu Gothic', sans-serif" font-size="11" letter-spacing="2">NEL</text>
+  </g>
+  <path d="M110 83h354" stroke="#3f7b5d" stroke-width="1"/>
+</svg>

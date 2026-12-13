@@ -26,12 +26,7 @@ body {
 
 .site-header {
 
-  background:
-    linear-gradient(
-      180deg,
-      #285943,
-      #3b6f4e
-    );
+  background: linear-gradient(90deg,rgba(40,89,67,.86),rgba(40,89,67,.4)),url("../../img/headers/shumatsu-reading-v1.png") center/cover;
 
   color:white;
 

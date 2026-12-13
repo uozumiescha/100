@@ -20,16 +20,8 @@ font-family:
 .site-header{
 
 background:
-
-linear-gradient(
-
-90deg,
-
-#21466a,
-
-#1db39d
-
-);
+linear-gradient(90deg,rgba(33,70,106,.88),rgba(29,179,157,.66)),
+url("../../img/headers/jircn-network-v1.png") center/cover;
 
 }
 
