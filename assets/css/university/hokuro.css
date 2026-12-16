@@ -27,17 +27,15 @@ body {
 
 .site-header {
 
-  background:
-
-    linear-gradient(
-      90deg,
-      #702c2c,
-      #8b7a32
-    );
+  background:linear-gradient(90deg,rgba(112,44,44,.86),rgba(112,44,44,.27)),url("../../img/headers/hokuro-archive-v1.png") center/cover;
 
 }
 
 
+
+.site-header .logo { display: inline-block; background: rgba(255,255,255,.94); padding: 4px; }
+.site-header .logo img { display: block; width: 240px; max-width: 80vw; height: auto; }
+.site-header nav a { color: #fff; }
 
 h1,
 h2,

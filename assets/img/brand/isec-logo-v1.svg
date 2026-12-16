@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="96" viewBox="0 0 480 96" role="img">
+  <path d="M17 24h24v47H17zM55 24h24v47H55z" fill="none" stroke="#234266" stroke-width="3"/>
+  <path d="M41 34h14M41 48h14M41 62h14" stroke="#6dc7e8" stroke-width="4"/>
+  <g fill="#234266" font-family="'Yu Gothic',Meiryo,sans-serif">
+    <text x="109" y="47" font-size="27" letter-spacing="2">国際種族倫理機構</text>
+    <text x="111" y="69" font-size="10" letter-spacing="1.5">ISEC</text>
+  </g>
+  <path d="M109 82h355" stroke="#6dc7e8"/>
+</svg>

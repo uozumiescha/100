@@ -12,10 +12,14 @@ font-size:15px;
 
 .site-header{
 
-background:#6a4d36;
+background:linear-gradient(90deg,rgba(72,48,29,.86),rgba(72,48,29,.32)),url("../../img/headers/seot-strata-v1.png") center/cover;
 color:white;
 
 }
+
+.site-header .logo { display: inline-block; background: rgba(255,255,255,.94); padding: 4px; }
+.site-header .logo img { display: block; width: 240px; max-width: 80vw; height: auto; }
+.site-header nav a { color: #fff; }
 
 h2{
 

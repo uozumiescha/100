@@ -17,10 +17,13 @@ sans-serif;
 
 .site-header{
 
-background:
-linear-gradient(90deg,#23435b,#4a6f94);
+background:linear-gradient(90deg,rgba(35,67,91,.88),rgba(35,67,91,.3)),url("../../img/headers/srf-workbench-v1.png") center/cover;
 
 }
+
+.site-header .logo { display: inline-block; background: rgba(255,255,255,.94); padding: 4px; }
+.site-header .logo img { display: block; width: 240px; max-width: 80vw; height: auto; }
+.site-header nav a { color: #fff; }
 
 h2{
 

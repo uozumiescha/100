@@ -1,0 +1,20 @@
+/* Category fallback: zero-specificity selectors; site CSS wins. */
+:where(body) { background: #f5f6f7; color: #222; }
+:where(.wrapper) { max-width: 1100px; margin-inline: auto; padding-inline: 20px; }
+:where(.site-header) { padding: 18px 0; border-bottom: 1px solid #ccd1d5; }
+:where(.site-header .wrapper) { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; justify-content: space-between; }
+:where(.logo) { font-size: 1.15rem; font-weight: bold; }
+:where(.logo img) { max-width: min(240px, 80vw); height: auto; }
+:where(.site-header .nav-tree) { padding: 0; margin: 0; gap: .5rem; }
+:where(.site-header nav a) { display: inline-block; }
+:where(main) { margin-block: 24px; overflow-wrap: anywhere; }
+:where(.content-layout article) { min-width: 0; padding: clamp(16px, 3vw, 32px); background: white; border: 1px solid #d9dce0; }
+:where(main a) { text-decoration: underline; }
+:where(main table) { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+:where(main th, main td) { padding: .5rem .75rem; border: 1px solid #d0d4d8; text-align: start; }
+:where(main img) { height: auto; }
+:where(.site-footer) { margin-top: 40px; padding: 20px 0; border-top: 1px solid #ccd1d5; }
+:where(.site-footer img) { height: auto; }
+/* Laboratory fallback; retain existing filename until migration is approved. */
+:where(.site-header) { background: #e4ebe5; }
+:where(.content-layout) { max-width: 864px; margin-inline: auto; }

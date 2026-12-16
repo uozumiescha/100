@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="96" viewBox="0 0 480 96" role="img">
+  <path d="M17 22h62v52H17z" fill="none" stroke="#8b5b37" stroke-width="3"/>
+  <path d="M23 29h50v38H23zM28 67h40" fill="none" stroke="#c27b34" stroke-width="2"/>
+  <path d="M37 29v38M59 29v38" stroke="#dbc7a7" stroke-width="1"/>
+  <g fill="#6d482c" font-family="'Yu Mincho','Noto Serif JP',serif">
+    <text x="109" y="47" font-size="29" letter-spacing="2">知的生態博物館</text>
+    <text x="111" y="69" font-family="'Yu Gothic',sans-serif" font-size="10" letter-spacing="1.4">INTELLECTUAL ECOLOGY MUSEUM</text>
+  </g>
+  <path d="M109 82h355" stroke="#c27b34"/>
+</svg>

@@ -11,9 +11,13 @@ sans-serif;
 
 .site-header{
 
-background:#234266;
+background:linear-gradient(90deg,rgba(35,66,102,.88),rgba(35,66,102,.35)),url("../../img/headers/isec-meeting-v1.png") center/cover;
 
 }
+
+.site-header .logo { display: inline-block; background: rgba(255,255,255,.94); padding: 4px; }
+.site-header .logo img { display: block; width: 240px; max-width: 80vw; height: auto; }
+.site-header nav a { color: #fff; }
 
 h2{
 

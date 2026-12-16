@@ -1,42 +1,23 @@
-/* =========================
-   UNIVERSITY BASE THEME
-========================= */
-
-body.site-university {
-  background: #f9f9fb;
-  color: #1a1a1a;
-  font-family: system-ui, sans-serif;
-}
-
-/* ヘッダー全体の大学共通トーン */
-.site-university .site-header {
-  border-bottom: 1px solid #ddd;
-  background: #fff;
-}
-
-/* ロゴ（大学共通） */
-.site-university .logo {
-  font-weight: 600;
-  letter-spacing: 0.5px;
-}
-
-/* ナビ（大学共通） */
-.site-university nav a {
-  color: #333;
-}
-
-.site-university nav a:hover {
-  color: #0066cc;
-}
-
-/* 記事の基礎トーン */
-.site-university article {
-  background: #fff;
-  border: 1px solid #e5e5e5;
-}
-
-/* サイドバー */
-.site-university aside {
-  background: #fafafa;
-  border-left: 1px solid #eee;
-}
+/* Category fallback: zero-specificity selectors; site CSS wins. */
+:where(body) { background: #f5f6f7; color: #222; }
+:where(.wrapper) { max-width: 1100px; margin-inline: auto; padding-inline: 20px; }
+:where(.site-header) { padding: 18px 0; border-bottom: 1px solid #ccd1d5; }
+:where(.site-header .wrapper) { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; justify-content: space-between; }
+:where(.logo) { font-size: 1.15rem; font-weight: bold; }
+:where(.logo img) { max-width: min(240px, 80vw); height: auto; }
+:where(.site-header .nav-tree) { padding: 0; margin: 0; gap: .5rem; }
+:where(.site-header nav a) { display: inline-block; }
+:where(main) { margin-block: 24px; overflow-wrap: anywhere; }
+:where(.content-layout article) { min-width: 0; padding: clamp(16px, 3vw, 32px); background: white; border: 1px solid #d9dce0; }
+:where(main a) { text-decoration: underline; }
+:where(main table) { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+:where(main th, main td) { padding: .5rem .75rem; border: 1px solid #d0d4d8; text-align: start; }
+:where(main img) { height: auto; }
+:where(.site-footer) { margin-top: 40px; padding: 20px 0; border-top: 1px solid #ccd1d5; }
+:where(.site-footer img) { height: auto; }
+/* University fallback */
+:where(.site-header) { background: #e8edf3; }
+:where(.content-layout) { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,260px); gap: 24px; align-items: start; }
+:where(.content-layout aside) { padding: 16px; background: #fafafa; border: 1px solid #e5e5e5; }
+:where(.content-layout--no-sidebar) { grid-template-columns: minmax(0,1fr); }
+@media (max-width: 760px) { :where(.content-layout) { grid-template-columns: minmax(0,1fr); } }

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="96" viewBox="0 0 480 96" role="img">
+  <path d="M17 25h62v46H17z" fill="none" stroke="#6a4d36" stroke-width="3"/>
+  <path d="M22 36h52M22 48h52M22 60h52" stroke="#aa8060" stroke-width="3"/>
+  <path d="M31 36v12m31 0v12" stroke="#6a4d36" stroke-width="2"/>
+  <g fill="#5a3f2c" font-family="'Yu Gothic',Meiryo,sans-serif">
+    <text x="109" y="47" font-size="27" letter-spacing="2">地下生態観測班</text>
+    <text x="111" y="69" font-size="10" letter-spacing="1.5">SEOT</text>
+  </g>
+  <path d="M109 82h355" stroke="#aa8060"/>
+</svg>

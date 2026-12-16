@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="96" viewBox="0 0 480 96" role="img">
+  <path d="M17 27h27l4 5 4-5h27v45H52l-4 5-4-5H17z" fill="none" stroke="#702c2c" stroke-width="3"/>
+  <path d="M48 32v39M24 39h16M24 49h16M56 39h16M56 49h16" stroke="#8b7a32" stroke-width="2"/>
+  <g fill="#702c2c" font-family="'Yu Mincho','Noto Serif JP',serif">
+    <text x="109" y="47" font-size="30" letter-spacing="3">帆黒大学</text>
+    <text x="111" y="69" font-family="'Yu Gothic',sans-serif" font-size="10" letter-spacing="1.6">HOKURO UNIVERSITY</text>
+  </g>
+  <path d="M109 82h355" stroke="#8b7a32"/>
+</svg>

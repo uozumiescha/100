@@ -19,19 +19,13 @@ font-family:
 
 .site-header{
 
-background:
-
-linear-gradient(
-
-90deg,
-
-#8b5b37,
-
-#c27b34
-
-);
+background:linear-gradient(90deg,rgba(101,62,33,.78),rgba(101,62,33,.28)),url("../../img/headers/iem-gallery-v1.png") center/cover;
 
 }
+
+.site-header .logo { display: inline-block; background: rgba(255,255,255,.94); padding: 4px; }
+.site-header .logo img { display: block; width: 240px; max-width: 80vw; height: auto; }
+.site-header nav a { color: #fff; }
 
 h2{
 
