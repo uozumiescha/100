@@ -1,0 +1,24 @@
+/* Shumatsu OPAC: scoped to the catalogue */
+#library-catalog { font-family: system-ui, sans-serif; line-height:1.65; color:#263c31; }
+#library-catalog * { box-sizing:border-box; }
+#library-catalog .library-panel { background:#fffdf6; border:1px solid #aab9a6; border-radius:4px; overflow:hidden; }
+#library-catalog .library-banner { background:#285943; color:white; padding:1rem 1.25rem; }
+#library-catalog .library-banner strong { display:block; font-size:1.2rem; letter-spacing:.08em; }
+#library-catalog .library-banner small { color:#e1eadc; }
+#library-catalog .library-controls { padding:1rem 1.25rem; display:grid; gap:.8rem; }
+#library-catalog .library-filters { display:flex; flex-wrap:wrap; gap:.8rem; align-items:end; }
+#library-catalog label { display:block; font-size:.85rem; font-weight:600; }
+#library-catalog input, #library-catalog select, #library-catalog button { font:inherit; padding:.55rem .7rem; border:1px solid #899e8e; border-radius:3px; background:white; color:#263c31; max-width:100%; }
+#library-catalog input { width:100%; }
+#library-catalog button { cursor:pointer; }
+#library-catalog :focus-visible { outline:3px solid #628d42; outline-offset:2px; }
+#library-catalog [role=status] { padding:.5rem 1rem; background:#e5ebdf; border-bottom:1px solid #aab9a6; font-size:.9rem; margin:1rem 0 0; }
+#library-results { background:#fffdf6; border:1px solid #aab9a6; border-top:0; }
+#library-results section { padding:1rem 1.25rem; border-bottom:1px solid #d5ded1; }
+#library-results section:last-child { border-bottom:0; }
+#library-results h3 { font-size:1.05rem; margin:.15rem 0 .4rem; overflow-wrap:anywhere; }
+#library-results p { margin:.35rem 0; font-size:.85rem; overflow-wrap:anywhere; }
+#library-results .library-id { font-family:monospace; color:#52675a; font-size:.8rem; }
+#library-results .library-access a { display:inline-block; margin:.25rem .5rem .25rem 0; padding:.25rem .55rem; border:1px solid #9bb09b; border-radius:3px; }
+#library-results > a, #library-results > p { display:block; padding:.7rem 1.25rem; }
+@media(max-width:540px) { #library-catalog .library-filters > div { flex:1 1 100%; } #library-catalog select { width:100%; } }

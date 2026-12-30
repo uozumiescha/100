@@ -1,0 +1,584 @@
+{
+  "categories": {
+    "LIT": "文学",
+    "ECO": "生物学",
+    "CUL": "民俗学",
+    "HIS": "歴史",
+    "PAT": "特許",
+    "LIN": "言語学",
+    "COM": "通信",
+    "PSY": "心理学",
+    "REL": "宗教",
+    "SOC": "社会",
+    "SCE": "科学",
+    "GEO": "地理",
+    "MOV": "映像資料",
+    "MUS": "音声資料",
+    "EDU": "教育"
+  },
+  "books": [
+    {
+      "id": "256-LIT-001",
+      "obs": 256,
+      "category": "LIT",
+      "title": "紅白の交錯",
+      "publisher": "AVL出版",
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": [
+        {
+          "site": "小説家になろう",
+          "url": "https://ncode.syosetu.com/n9416mb/",
+          "label": "作品を読む"
+        }
+      ]
+    },
+    {
+      "id": "256-LIT-002",
+      "obs": 256,
+      "category": "LIT",
+      "title": "紅白の交錯-コンチェルト-",
+      "publisher": "AVL出版",
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "256-LIT-003",
+      "obs": 256,
+      "category": "LIT",
+      "title": "牙人斥候ルーグル",
+      "publisher": "AVL出版",
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": [
+        {
+          "site": "小説家になろう",
+          "url": "https://ncode.syosetu.com/n6945mi/",
+          "label": "作品を読む"
+        }
+      ]
+    },
+    {
+      "id": "256-ECO-001",
+      "obs": 256,
+      "category": "ECO",
+      "title": "牙人生物学",
+      "publisher": "AVL出版",
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "256-REL-001",
+      "obs": 256,
+      "category": "REL",
+      "title": "牙人宗教学",
+      "publisher": "AVL出版",
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "256-REL-002",
+      "obs": 256,
+      "category": "REL",
+      "title": "素養としての真炎教",
+      "publisher": "AVL出版",
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "256-REL-003",
+      "obs": 256,
+      "category": "REL",
+      "title": "ヴルク神話集",
+      "publisher": "AVL出版",
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "256-REL-004",
+      "obs": 256,
+      "category": "REL",
+      "title": "アンシア神話集",
+      "publisher": "AVL出版",
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "256-SOC-001",
+      "obs": 256,
+      "category": "SOC",
+      "title": "ヴリコラクラード現代社会",
+      "publisher": "AVL出版",
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "256-LIN-001",
+      "obs": 256,
+      "category": "LIN",
+      "title": "牙人言語学概論",
+      "publisher": "AVL出版",
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "256-LIN-002",
+      "obs": 256,
+      "category": "LIN",
+      "title": "旧ヴルク語概論",
+      "publisher": "AVL出版",
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "256-LIN-003",
+      "obs": 256,
+      "category": "LIN",
+      "title": "現代ヴルク語概論",
+      "publisher": "AVL出版",
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "256-PSY-001",
+      "obs": 256,
+      "category": "PSY",
+      "title": "犯罪心理学概論",
+      "publisher": "AVL出版",
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "256-COM-001",
+      "obs": 256,
+      "category": "COM",
+      "title": "軍事区通信兵基礎教本",
+      "publisher": "AVL出版",
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "256-HIS-001",
+      "obs": 256,
+      "category": "HIS",
+      "title": "ヴリコラクラード建国史",
+      "publisher": "AVL出版",
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": [
+        {
+          "site": "小説家になろう",
+          "url": "https://ncode.syosetu.com/n6956mi/",
+          "label": "関連資料：第一次血液供給危機の記録"
+        }
+      ]
+    },
+    {
+      "id": "256-HIS-002",
+      "obs": 256,
+      "category": "HIS",
+      "title": "ケントロン・シミオ建国史",
+      "publisher": "AVL出版",
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "198-CUL-001",
+      "obs": 198,
+      "category": "CUL",
+      "title": "はぐれワルプルギス伝説",
+      "publisher": "北方出版",
+      "author": null,
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "198-ECO-001",
+      "obs": 198,
+      "category": "ECO",
+      "title": "ワル恋から学ぶ、ワルプルギスとは",
+      "publisher": "北方出版",
+      "author": null,
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "198-ECO-002",
+      "obs": 198,
+      "category": "ECO",
+      "title": "漫画でわかる！ワルプルギス！",
+      "publisher": "北方出版",
+      "author": null,
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "198-GEO-001",
+      "obs": 198,
+      "category": "GEO",
+      "title": "世界の歩き方：ワルプルギス",
+      "publisher": "北方出版",
+      "author": null,
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "198-GEO-002",
+      "obs": 198,
+      "category": "GEO",
+      "title": "旅ぶらり　北方特集～伝説の巡礼～",
+      "publisher": "北方出版",
+      "author": null,
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "198-LIT-002",
+      "obs": 198,
+      "category": "LIT",
+      "title": "新訳 はぐれワルプルギス",
+      "publisher": "北方出版",
+      "author": null,
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "198-MOV-001",
+      "obs": 198,
+      "category": "MOV",
+      "title": "ワルプルギス伝説",
+      "publisher": "オルトナムービーズ",
+      "author": null,
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "198-MOV-002",
+      "obs": 198,
+      "category": "MOV",
+      "title": "新・ワルプルギス伝説",
+      "publisher": "オルトナムービーズ",
+      "author": null,
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "198-MOV-003",
+      "obs": 198,
+      "category": "MOV",
+      "title": "はぐれワルプルギス恋物語",
+      "publisher": "ウィルトンアニメーション",
+      "author": null,
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "198-EDU-001",
+      "obs": 198,
+      "category": "EDU",
+      "title": "森境守衛のおしごと",
+      "publisher": "北方出版",
+      "author": null,
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "198-PSY-001",
+      "obs": 198,
+      "category": "PSY",
+      "title": "ワルプルギス行動心理学",
+      "publisher": "北方出版",
+      "author": null,
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "400-LIT-001",
+      "obs": 400,
+      "category": "LIT",
+      "title": "夜行性の二匹",
+      "publisher": null,
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": [
+        {
+          "site": "カクヨム",
+          "url": "https://kakuyomu.jp/works/2912051601750356321",
+          "label": "作品を読む"
+        }
+      ]
+    },
+    {
+      "id": "100-LIT-001",
+      "obs": 100,
+      "category": "LIT",
+      "title": "イチゴミルク物語～吸いたい赤は混ざっていく～",
+      "publisher": null,
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": [
+        {
+          "site": "カクヨム",
+          "url": "https://kakuyomu.jp/works/2912051600863609292",
+          "label": "作品を読む"
+        },
+        {
+          "site": "小説家になろう",
+          "url": "https://ncode.syosetu.com/n0642mh/",
+          "label": "作品を読む"
+        }
+      ]
+    },
+    {
+      "id": "100-LIT-002",
+      "obs": 100,
+      "category": "LIT",
+      "title": "四葉の不幸なクローバー",
+      "publisher": null,
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": [
+        {
+          "site": "カクヨム",
+          "url": "https://kakuyomu.jp/works/2912051597955284887",
+          "label": "作品を読む"
+        },
+        {
+          "site": "小説家になろう",
+          "url": "https://ncode.syosetu.com/n0645mh/",
+          "label": "作品を読む"
+        }
+      ]
+    },
+    {
+      "id": "100-LIT-003",
+      "obs": 100,
+      "category": "LIT",
+      "title": "終わったハロウィン",
+      "publisher": null,
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": [
+        {
+          "site": "カクヨム",
+          "url": "https://kakuyomu.jp/works/2912051597944203937",
+          "label": "作品を読む"
+        },
+        {
+          "site": "小説家になろう",
+          "url": "https://ncode.syosetu.com/n0633mh/",
+          "label": "作品を読む"
+        }
+      ]
+    },
+    {
+      "id": "100-LIT-004",
+      "obs": 100,
+      "category": "LIT",
+      "title": "The forgotten flame",
+      "publisher": null,
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": [
+        {
+          "site": "カクヨム",
+          "url": "https://kakuyomu.jp/works/2912051597916899426",
+          "label": "作品を読む"
+        },
+        {
+          "site": "小説家になろう",
+          "url": "https://ncode.syosetu.com/n0625mh/",
+          "label": "作品を読む"
+        }
+      ]
+    },
+    {
+      "id": "100-LIT-005",
+      "obs": 100,
+      "category": "LIT",
+      "title": "ツイてない夏の日",
+      "publisher": null,
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": [
+        {
+          "site": "カクヨム",
+          "url": "https://kakuyomu.jp/works/2912051597941983753",
+          "label": "作品を読む"
+        },
+        {
+          "site": "小説家になろう",
+          "url": "https://ncode.syosetu.com/n0636mh/",
+          "label": "作品を読む"
+        }
+      ]
+    },
+    {
+      "id": "100-LIT-006",
+      "obs": 100,
+      "category": "LIT",
+      "title": "転生したらリジェネ持ちになったせいで吸血鬼美少女三姉妹に「味が薄くならない」と気に入られ、血袋として永遠に吸われ続ける地獄が始まった件",
+      "publisher": null,
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": [
+        {
+          "site": "カクヨム",
+          "url": "https://kakuyomu.jp/works/2912051597916956857",
+          "label": "作品を読む"
+        },
+        {
+          "site": "小説家になろう",
+          "url": "https://ncode.syosetu.com/n0640mh/",
+          "label": "作品を読む"
+        }
+      ]
+    },
+    {
+      "id": "100-LIT-007",
+      "obs": 100,
+      "category": "LIT",
+      "title": "銀時計の誓い",
+      "publisher": null,
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": [
+        {
+          "site": "カクヨム",
+          "url": "https://kakuyomu.jp/works/2912051597916717364",
+          "label": "作品を読む"
+        },
+        {
+          "site": "小説家になろう",
+          "url": "https://ncode.syosetu.com/n0617mh/",
+          "label": "作品を読む"
+        }
+      ]
+    },
+    {
+      "id": "100-LIT-008",
+      "obs": 100,
+      "category": "LIT",
+      "title": "転生先は邪神様！？ただし割とブラックな環境にて",
+      "publisher": null,
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "100-LIT-009",
+      "obs": 100,
+      "category": "LIT",
+      "title": "エレメント・サーガ（仮）",
+      "publisher": null,
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "100-LIT-010",
+      "obs": 100,
+      "category": "LIT",
+      "title": "風に踊らされて（仮）",
+      "publisher": null,
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "100-LIT-011",
+      "obs": 100,
+      "category": "LIT",
+      "title": "アンバランスサイシクス",
+      "publisher": null,
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "100-LIT-012",
+      "obs": 100,
+      "category": "LIT",
+      "title": "お残しは許しまへんで",
+      "publisher": null,
+      "author": "魚住エスカ",
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "100-MOV-001",
+      "obs": 100,
+      "category": "MOV",
+      "title": "阿鼻叫喚ゲイル",
+      "publisher": "シーガル・ピクチャーズ",
+      "author": null,
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "100-MOV-002",
+      "obs": 100,
+      "category": "MOV",
+      "title": "デス・エヴォルブ",
+      "publisher": "シーガル・ピクチャーズ",
+      "author": null,
+      "iwsbn": null,
+      "holdings": null,
+      "access": []
+    }
+  ]
+}
