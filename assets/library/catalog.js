@@ -25,7 +25,7 @@
         const selected = new URLSearchParams(location.search).get("book");
         const matches = books.filter(book => (!selected || book.id === selected) && (!category.value || book.category === category.value) &&
           (!world.value || String(book.obs) === world.value) &&
-          terms.every(term => normalize([book.title,book.edition,book.originalTitle,book.institution,book.originalAuthors,book.translator,book.author,book.publisher,book.id,book.iwsbn,"OBS-"+book.obs,categories[book.category]].join(" ")).includes(term)));
+          terms.every(term => normalize([book.title,book.reading,book.speaker,book.subject,book.edition,book.originalTitle,book.institution,book.originalAuthors,book.translator,book.author,book.publisher,book.id,book.iwsbn,"OBS-"+book.obs,categories[book.category]].join(" ")).includes(term)));
         results.replaceChildren();
         status.textContent = "検索結果 " + matches.length + "件 / 全" + books.length + "件";
         if (!matches.length) { const empty = document.createElement("p"); empty.textContent = "該当する資料がありません。"; results.append(empty); }
@@ -37,7 +37,7 @@
           permalink.textContent = [book.title, book.edition].filter(Boolean).join("　");
           permalink.href = "?book=" + encodeURIComponent(book.id);
           title.append(permalink); item.append(title);
-          if (selected && book.edition) {
+          if (selected && (book.edition || book.cover)) {
             document.title = permalink.textContent + "｜習松大学附属図書館";
             root.querySelector(".library-controls").hidden = true;
             const record = document.createElement("div");
@@ -50,10 +50,12 @@
             }
             const dl = document.createElement("dl");
             for (const [label, value] of [
+              ["話し手", book.speaker],
+              ["取材対象世界", book.subject], ["内容紹介", book.summary],
               ["原題", book.originalTitle], ["原著側の大学", book.institution],
               [book.translator ? "原著者" : "編者", book.author], ["原綴", book.originalAuthors],
               ["日本語訳", book.translator], [book.translator ? "日本語版出版者" : "出版者", book.publisher],
-              ["版・媒体", book.edition + "（紙）"], ["IWSBN", book.iwsbn]
+              ["版・媒体", book.edition && book.edition + "（紙）"], ["IWSBN", book.iwsbn]
             ]) {
               if (!value) continue;
               const dt = document.createElement("dt"), dd = document.createElement("dd");
@@ -68,7 +70,7 @@
             }
           } else {
           const meta = document.createElement("p");
-          meta.textContent = [book.publisher || "出版者未登録",book.author || "著者未登録",book.iwsbn ? "IWSBN "+book.iwsbn : "IWSBN未登録"].join(" ／ ");
+          meta.textContent = [...(book.speaker ? [book.publisher, book.speaker + "（話し手）"] : [book.publisher || "出版者未登録",book.author || "著者未登録"]),book.iwsbn ? "IWSBN "+book.iwsbn : "IWSBN未登録"].join(" ／ ");
           item.append(meta);
           }
           const access = document.createElement("p"); access.className = "library-access";
