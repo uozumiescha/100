@@ -1,0 +1,25 @@
+body { background:#080b08; color:#d5e4b0; font-family: "MS PGothic", "Meiryo", sans-serif; }
+.site-header { background:#000; border-bottom:3px double #a4d641; text-align:center; }
+.site-header .logo { display:inline-block; color:#d4ff44; font-size:clamp(1.8rem,5vw,3rem); font-weight:bold; text-decoration:none; text-shadow:2px 2px #376000; animation:rift-sway 3s ease-in-out infinite; }
+@keyframes rift-sway { 0%,100% { transform:translateX(-12px); } 50% { transform:translateX(12px); } }
+@media(prefers-reduced-motion:reduce) { .site-header .logo { animation:none; } }
+a, main a, .site-header a:not(.logo) { color:#aaff44; }
+a:visited, main a:visited { color:#87baff; }
+a:hover, main a:hover { color:#fff; }
+a:focus-visible { outline:2px solid #d4ff44; outline-offset:3px; }
+.site-header .nav-tree, .riftmouth-menu { display:flex; flex-wrap:wrap; justify-content:center; gap:.5rem 1rem; list-style:none; padding:1rem; }
+.riftmouth-content { max-width:850px; margin:1rem auto; padding:1rem; border:1px solid #55772a; background:#101610; overflow-wrap:anywhere; }
+.riftmouth-content img[src*="/img/shop/riftmouth/"] { display:block; width:100%; max-width:480px; height:auto; margin:1em auto; border:1px solid #55772a; box-sizing:border-box; }
+.riftmouth-content h1 { color:#d4ff44; text-align:center; border-bottom:3px double #55772a; padding-bottom:.5rem; }
+.riftmouth-content h2 { color:#b8ee52; background:#24351b; padding:.4rem .7rem; }
+.riftmouth-menu { border-top:1px dashed #55772a; margin-top:2rem; }
+.site-footer { background:#000; color:#b6c89b; border-top:1px solid #55772a; }
+.site-footer img { display:none; }
+.breadcrumbs { color:#b6c89b; }
+
+.riftmouth-content table{width:100%;border-collapse:collapse;background:#080e07;font-variant-numeric:tabular-nums}
+.riftmouth-content th,.riftmouth-content td{border:1px solid #536939;padding:.45em}
+.riftmouth-content th{background:#31421b;color:#edffb6}
+.riftmouth-content tr:nth-child(even){background:#192411}
+.riftmouth-content td:last-child{white-space:nowrap}
+@media(max-width:480px){.riftmouth-content{padding:.6rem}.riftmouth-content table{font-size:.82rem}.riftmouth-content td:last-child{white-space:normal}.site-header .nav-tree{gap:.2rem .7rem}}
