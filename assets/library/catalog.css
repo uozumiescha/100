@@ -22,3 +22,10 @@
 #library-results .library-access a { display:inline-block; margin:.25rem .5rem .25rem 0; padding:.25rem .55rem; border:1px solid #9bb09b; border-radius:3px; }
 #library-results > a, #library-results > p { display:block; padding:.7rem 1.25rem; }
 @media(max-width:540px) { #library-catalog .library-filters > div { flex:1 1 100%; } #library-catalog select { width:100%; } }
+
+#library-catalog .library-controls[hidden] { display:none; }
+#library-results .library-record { display:flex; flex-wrap:wrap; align-items:flex-start; gap:1rem; margin:1rem 0; }
+#library-results .library-record img { width:min(100%, 215px); height:auto; margin:0 auto; }
+#library-results .library-record dl { flex:1 1 260px; margin:0; font-size:.9rem; overflow-wrap:anywhere; }
+#library-results .library-record dt { color:#285943; font-weight:bold; font-size:.8rem; }
+#library-results .library-record dd { margin:0 0 .45rem; padding:0 0 .3rem; border-bottom:1px solid #d5ded1; }

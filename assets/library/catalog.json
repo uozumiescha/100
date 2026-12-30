@@ -24,7 +24,7 @@
       "title": "紅白の交錯",
       "publisher": "AVL出版",
       "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "256-0001-0001-5",
       "holdings": null,
       "access": [
         {
@@ -41,7 +41,7 @@
       "title": "紅白の交錯-コンチェルト-",
       "publisher": "AVL出版",
       "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "256-0001-0002-4",
       "holdings": null,
       "access": []
     },
@@ -52,7 +52,7 @@
       "title": "牙人斥候ルーグル",
       "publisher": "AVL出版",
       "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "256-0001-0016-7",
       "holdings": null,
       "access": [
         {
@@ -67,9 +67,29 @@
       "obs": 256,
       "category": "ECO",
       "title": "牙人生物学",
+      "edition": "初版",
+      "otherEdition": "256-ECO-002",
       "publisher": "AVL出版",
-      "author": "魚住エスカ",
-      "iwsbn": null,
+      "author": "アンスロポリス牙人研究所（編）",
+      "iwsbn": "256-0001-0003-3",
+      "holdings": null,
+      "access": []
+    },
+    {
+      "id": "256-ECO-002",
+      "obs": 256,
+      "category": "ECO",
+      "title": "牙人生物学",
+      "edition": "第二版",
+      "originalTitle": "Vruk-no Arskhr",
+      "institution": "Skhros　スクロス大学（OBS-256）",
+      "author": "メリス・フォン・セラント、エフラ・ネルヴィク、ルレズ・カルディス",
+      "originalAuthors": "Meris Fon Serant / Ekhra Nervik / Lurez Kardis",
+      "translator": "大森ウルシ・魚住エスカ",
+      "publisher": "AVL出版",
+      "iwsbn": "256-0001-0017-6",
+      "cover": "256-ECO-002.png",
+      "otherEdition": "256-ECO-001",
       "holdings": null,
       "access": []
     },
@@ -80,7 +100,7 @@
       "title": "牙人宗教学",
       "publisher": "AVL出版",
       "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "256-0001-0004-2",
       "holdings": null,
       "access": []
     },
@@ -91,7 +111,7 @@
       "title": "素養としての真炎教",
       "publisher": "AVL出版",
       "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "256-0001-0010-3",
       "holdings": null,
       "access": []
     },
@@ -101,8 +121,8 @@
       "category": "REL",
       "title": "ヴルク神話集",
       "publisher": "AVL出版",
-      "author": "魚住エスカ",
-      "iwsbn": null,
+      "author": "魚住エスカ（編訳）",
+      "iwsbn": "256-0001-0012-1",
       "holdings": null,
       "access": []
     },
@@ -112,8 +132,8 @@
       "category": "REL",
       "title": "アンシア神話集",
       "publisher": "AVL出版",
-      "author": "魚住エスカ",
-      "iwsbn": null,
+      "author": "魚住エスカ（編訳）",
+      "iwsbn": "256-0001-0013-0",
       "holdings": null,
       "access": []
     },
@@ -124,7 +144,7 @@
       "title": "ヴリコラクラード現代社会",
       "publisher": "AVL出版",
       "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "256-0001-0005-1",
       "holdings": null,
       "access": []
     },
@@ -134,8 +154,8 @@
       "category": "LIN",
       "title": "牙人言語学概論",
       "publisher": "AVL出版",
-      "author": "魚住エスカ",
-      "iwsbn": null,
+      "author": "魚住エスカ・大森ウルシ（共著）",
+      "iwsbn": "256-0001-0006-0",
       "holdings": null,
       "access": []
     },
@@ -145,8 +165,8 @@
       "category": "LIN",
       "title": "旧ヴルク語概論",
       "publisher": "AVL出版",
-      "author": "魚住エスカ",
-      "iwsbn": null,
+      "author": "大森ウルシ",
+      "iwsbn": "256-0001-0007-9",
       "holdings": null,
       "access": []
     },
@@ -156,8 +176,8 @@
       "category": "LIN",
       "title": "現代ヴルク語概論",
       "publisher": "AVL出版",
-      "author": "魚住エスカ",
-      "iwsbn": null,
+      "author": "大森ウルシ・片桐ユフキ（共著）",
+      "iwsbn": "256-0001-0008-8",
       "holdings": null,
       "access": []
     },
@@ -168,7 +188,7 @@
       "title": "犯罪心理学概論",
       "publisher": "AVL出版",
       "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "256-0001-0009-7",
       "holdings": null,
       "access": []
     },
@@ -179,7 +199,7 @@
       "title": "軍事区通信兵基礎教本",
       "publisher": "AVL出版",
       "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "256-0001-0011-2",
       "holdings": null,
       "access": []
     },
@@ -190,7 +210,7 @@
       "title": "ヴリコラクラード建国史",
       "publisher": "AVL出版",
       "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "256-0001-0014-9",
       "holdings": null,
       "access": [
         {
@@ -207,7 +227,7 @@
       "title": "ケントロン・シミオ建国史",
       "publisher": "AVL出版",
       "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "256-0001-0015-8",
       "holdings": null,
       "access": []
     },
@@ -218,7 +238,7 @@
       "title": "はぐれワルプルギス伝説",
       "publisher": "北方出版",
       "author": null,
-      "iwsbn": null,
+      "iwsbn": "198-0001-0001-2",
       "holdings": null,
       "access": []
     },
@@ -228,8 +248,8 @@
       "category": "ECO",
       "title": "ワル恋から学ぶ、ワルプルギスとは",
       "publisher": "北方出版",
-      "author": null,
-      "iwsbn": null,
+      "author": "井坂イスク（監修）",
+      "iwsbn": "198-0001-0002-1",
       "holdings": null,
       "access": []
     },
@@ -239,8 +259,8 @@
       "category": "ECO",
       "title": "漫画でわかる！ワルプルギス！",
       "publisher": "北方出版",
-      "author": null,
-      "iwsbn": null,
+      "author": "井坂イスク（監修）",
+      "iwsbn": "198-0001-0003-0",
       "holdings": null,
       "access": []
     },
@@ -251,7 +271,7 @@
       "title": "世界の歩き方：ワルプルギス",
       "publisher": "北方出版",
       "author": null,
-      "iwsbn": null,
+      "iwsbn": "198-0001-0004-9",
       "holdings": null,
       "access": []
     },
@@ -262,7 +282,7 @@
       "title": "旅ぶらり　北方特集～伝説の巡礼～",
       "publisher": "北方出版",
       "author": null,
-      "iwsbn": null,
+      "iwsbn": "198-0001-0005-8",
       "holdings": null,
       "access": []
     },
@@ -273,7 +293,7 @@
       "title": "新訳 はぐれワルプルギス",
       "publisher": "北方出版",
       "author": null,
-      "iwsbn": null,
+      "iwsbn": "198-0001-0006-7",
       "holdings": null,
       "access": []
     },
@@ -317,7 +337,7 @@
       "title": "森境守衛のおしごと",
       "publisher": "北方出版",
       "author": null,
-      "iwsbn": null,
+      "iwsbn": "198-0001-0007-6",
       "holdings": null,
       "access": []
     },
@@ -327,8 +347,8 @@
       "category": "PSY",
       "title": "ワルプルギス行動心理学",
       "publisher": "北方出版",
-      "author": null,
-      "iwsbn": null,
+      "author": "井坂イスク（著）",
+      "iwsbn": "198-0001-0008-5",
       "holdings": null,
       "access": []
     },
@@ -337,9 +357,9 @@
       "obs": 400,
       "category": "LIT",
       "title": "夜行性の二匹",
-      "publisher": null,
+      "publisher": "宵待書房",
       "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "400-0001-0001-4",
       "holdings": null,
       "access": [
         {
@@ -354,9 +374,9 @@
       "obs": 100,
       "category": "LIT",
       "title": "イチゴミルク物語～吸いたい赤は混ざっていく～",
-      "publisher": null,
+      "publisher": "夕凪書房",
       "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "100-0001-0001-7",
       "holdings": null,
       "access": [
         {
@@ -376,9 +396,9 @@
       "obs": 100,
       "category": "LIT",
       "title": "四葉の不幸なクローバー",
-      "publisher": null,
+      "publisher": "夕凪書房",
       "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "100-0001-0002-6",
       "holdings": null,
       "access": [
         {
@@ -398,9 +418,9 @@
       "obs": 100,
       "category": "LIT",
       "title": "終わったハロウィン",
-      "publisher": null,
+      "publisher": "夕凪書房",
       "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "100-0001-0003-5",
       "holdings": null,
       "access": [
         {
@@ -420,9 +440,9 @@
       "obs": 100,
       "category": "LIT",
       "title": "The forgotten flame",
-      "publisher": null,
+      "publisher": "灯台舎",
       "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "100-0002-0001-6",
       "holdings": null,
       "access": [
         {
@@ -442,9 +462,9 @@
       "obs": 100,
       "category": "LIT",
       "title": "ツイてない夏の日",
-      "publisher": null,
+      "publisher": "夕凪書房",
       "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "100-0001-0004-4",
       "holdings": null,
       "access": [
         {
@@ -464,9 +484,9 @@
       "obs": 100,
       "category": "LIT",
       "title": "転生したらリジェネ持ちになったせいで吸血鬼美少女三姉妹に「味が薄くならない」と気に入られ、血袋として永遠に吸われ続ける地獄が始まった件",
-      "publisher": null,
+      "publisher": "七曜出版",
       "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "100-0003-0001-5",
       "holdings": null,
       "access": [
         {
@@ -486,9 +506,9 @@
       "obs": 100,
       "category": "LIT",
       "title": "銀時計の誓い",
-      "publisher": null,
+      "publisher": "灯台舎",
       "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "100-0002-0002-5",
       "holdings": null,
       "access": [
         {
@@ -508,31 +528,9 @@
       "obs": 100,
       "category": "LIT",
       "title": "転生先は邪神様！？ただし割とブラックな環境にて",
-      "publisher": null,
+      "publisher": "七曜出版",
       "author": "魚住エスカ",
-      "iwsbn": null,
-      "holdings": null,
-      "access": []
-    },
-    {
-      "id": "100-LIT-009",
-      "obs": 100,
-      "category": "LIT",
-      "title": "エレメント・サーガ（仮）",
-      "publisher": null,
-      "author": "魚住エスカ",
-      "iwsbn": null,
-      "holdings": null,
-      "access": []
-    },
-    {
-      "id": "100-LIT-010",
-      "obs": 100,
-      "category": "LIT",
-      "title": "風に踊らされて（仮）",
-      "publisher": null,
-      "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "100-0003-0002-4",
       "holdings": null,
       "access": []
     },
@@ -541,9 +539,9 @@
       "obs": 100,
       "category": "LIT",
       "title": "アンバランスサイシクス",
-      "publisher": null,
+      "publisher": "七曜出版",
       "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "100-0003-0003-3",
       "holdings": null,
       "access": []
     },
@@ -552,9 +550,9 @@
       "obs": 100,
       "category": "LIT",
       "title": "お残しは許しまへんで",
-      "publisher": null,
+      "publisher": "夕凪書房",
       "author": "魚住エスカ",
-      "iwsbn": null,
+      "iwsbn": "100-0001-0005-3",
       "holdings": null,
       "access": []
     },
